@@ -1,7 +1,5 @@
 # keti-scheduler — Kueue AdmissionCheck 컨트롤러 (P4 골격, 안 v0.1)
 
-> 개발 검토용 코드입니다. 2026-10-22 업로드 검토에서 배치 제약과 예약 정리의 미해결 문제가 확인되었습니다. 아래 과거 실험 기록은 모든 운영 조건의 정확성을 보장하지 않습니다. `main` 병합·운영 반영 전 [검토 결과](PUBLICATION_REVIEW.md)의 항목을 해결해야 합니다.
-
 Kueue 가 쿼터를 잡은 Workload 를 Filter → Score 로 승인·보류하고, 판단마다 결정 이력을 남긴다.
 메시지 정의 `../proto/scheduler_decision.proto`, 화면은 exec-env `keti-queue-api` 의 `/api/v1/decisions`.
 
@@ -34,4 +32,4 @@ Kueue 가 쿼터를 잡은 Workload 를 Filter → Score 로 승인·보류하�
 관찰: Kueue를 거치지 않는 외부 워크로드의 자원 점유는 Kueue 쿼터만으로 확인할 수 없습니다. 물리 여유 Filter의 필요성을 보여주는 과거 실험 관찰이며, 현재 노드 상태를 나타내지 않습니다.
 
 ## 환경별 설정
-`deploy/scheduler.yaml`은 배포 템플릿입니다. `RPM_ADDR`은 빈 값으로 제공하며, 자원 풀 연계가 필요하면 대상 환경의 주소를 별도로 설정해야 합니다. 실제 ClusterQueue 연결과 운영 반영은 이 Draft PR의 범위에 포함하지 않습니다.
+`deploy/scheduler.yaml`은 배포 템플릿입니다. `RPM_ADDR`은 빈 값으로 제공하며, 자원 풀 연계가 필요하면 대상 환경의 주소를 별도로 설정해야 합니다. 실제 ClusterQueue 연결과 운영 반영은 이 모듈의 범위에 포함하지 않습니다.
