@@ -75,15 +75,3 @@ resource-pool-manager (REST `:8082`, gRPC `:50052`)
 
 See [LICENSE](LICENSE) for details.
 
-## Contributors
-
-| Name | Role |
-|------|------|
-| corehun | Project Lead |
-| DrakwonJ | Developer |
-| joingi99 | Developer |
-| KilJuHyun | Developer |
-| Kim-HanGyeol | Developer |
-| Nick-Stokes | Developer |
-| Sim-suyeon | Developer |
-| o-yejin | Developer |
